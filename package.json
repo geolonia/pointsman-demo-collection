@@ -17,12 +17,12 @@
     "load:catalog": "node scripts/load-catalog.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.10.3",
-    "@playwright/test": "~1.65.2",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@playwright/test": "~1.66.0",
     "maplibre-gl": "5.24.1",
     "typescript": "^7.0.2",
     "vitest": "~4.1.11",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "packageManager": "pnpm@12.9.1"
 }
